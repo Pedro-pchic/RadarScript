@@ -1,0 +1,7 @@
+programa error_lexico_numeral;
+
+entero velocidad;
+
+velocidad = 120 # 20;
+
+reporte(velocidad);

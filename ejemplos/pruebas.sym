@@ -1,0 +1,12 @@
+TABLA DE SÍMBOLOS:
+----------------------------------------
+IDENTIFICADOR         TIPO
+----------------------------------------
+distancia             entero
+velocidad             entero
+limite_velocidad      entero
+zona_segura           entero
+objeto                cadena
+sector                cadena
+amenaza               booleano
+zona_critica          booleano

@@ -1,0 +1,29 @@
+programa radar_seguridad_aerea;
+
+entero distancia_objetivo;
+entero velocidad_objetivo;
+decimal altitud_objetivo;
+cadena identificador;
+booleano amenaza_detectada;
+
+distancia_objetivo = 75;
+velocidad_objetivo = 320;
+altitud_objetivo = 1500.50;
+
+identificador = "DRON-X14";
+
+amenaza_detectada = verdadero;
+
+reporte("=== SISTEMA RADAR ACTIVADO ===");
+reporte(identificador);
+reporte(distancia_objetivo);
+reporte(velocidad_objetivo);
+reporte(altitud_objetivo);
+
+si amenaza_detectada entonces
+    alerta("OBJETO HOSTIL DETECTADO");
+fin
+
+velocidad_objetivo = velocidad_objetivo @ 20;
+
+reporte("Analisis finalizado");

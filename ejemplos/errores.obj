@@ -1,0 +1,4 @@
+MOV velocidad, 120
+LOAD velocidad
+REPORTE
+HALT

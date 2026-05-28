@@ -1,0 +1,57 @@
+MOV distancia, 90
+MOV velocidad, 140
+MOV limite_velocidad, 100
+MOV zona_segura, 50
+MOV objeto, "Dron no identificado"
+MOV sector, "Sector Oeste"
+LOAD velocidad
+LOAD limite_velocidad
+GT
+STORE t1
+MOV amenaza, t1
+LOAD distancia
+LOAD zona_segura
+LT
+STORE t2
+MOV zona_critica, t2
+LOAD objeto
+REPORTE
+LOAD sector
+REPORTE
+LOAD distancia
+REPORTE
+LOAD velocidad
+REPORTE
+LOAD amenaza
+JMPF L1
+LOAD "Amenaza por velocidad superior al limite"
+ALERTA
+L1:
+L2:
+LOAD distancia
+LOAD zona_segura
+GT
+STORE t3
+LOAD t3
+JMPF L3
+LOAD distancia
+LOAD 10
+SUB
+STORE t4
+MOV distancia, t4
+LOAD distancia
+REPORTE
+JMP L2
+L3:
+LOAD distancia
+LOAD zona_segura
+EQ
+STORE t5
+LOAD t5
+JMPF L4
+LOAD "Objeto alcanzo el limite de zona segura"
+ALERTA
+L4:
+LOAD "Analisis radar finalizado"
+REPORTE
+HALT

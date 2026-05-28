@@ -1,0 +1,39 @@
+MOV distancia, 80
+MOV velocidad, 120
+MOV limite, 100
+MOV objeto, "Avion detectado"
+LOAD velocidad
+LOAD limite
+GT
+STORE t1
+MOV amenaza, t1
+LOAD objeto
+REPORTE
+LOAD distancia
+REPORTE
+LOAD velocidad
+REPORTE
+LOAD amenaza
+JMPF L1
+LOAD "Amenaza detectada por velocidad alta"
+ALERTA
+L1:
+L2:
+LOAD distancia
+LOAD 50
+GT
+STORE t2
+LOAD t2
+JMPF L3
+LOAD distancia
+LOAD 10
+SUB
+STORE t3
+MOV distancia, t3
+LOAD distancia
+REPORTE
+JMP L2
+L3:
+LOAD "Escaneo finalizado"
+REPORTE
+HALT

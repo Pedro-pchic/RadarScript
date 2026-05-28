@@ -1,0 +1,11 @@
+// Programa con errores intencionales para probar el compilador
+programa prueba_errores;
+entero numero;
+cadena mensaje;
+
+numero = 100;
+numero = "esto es un error de tipo";
+mensaje = numero + 50;
+variable_no_declarada = 99;
+
+reporte("Fin");

@@ -1,0 +1,14 @@
+⚠  ERRORES SINTÁCTICOS:
+ERROR SINTÁCTICO en línea 1: el archivo debe comenzar con la palabra 'programa', pero se encontró 'entero'
+ERROR SINTÁCTICO en línea 1: se esperaba 'IDENTIFICADOR' (en nombre del programa), pero se encontró 'entero'
+ERROR SINTÁCTICO en línea 1: se esperaba 'PUNTO_Y_COMA' (en cabecera del programa), pero se encontró 'entero'
+
+TABLA DE SÍMBOLOS:
+----------------------------------------
+IDENTIFICADOR         TIPO
+----------------------------------------
+distancia             entero
+velocidad             entero
+limite                entero
+objeto                cadena
+amenaza               booleano

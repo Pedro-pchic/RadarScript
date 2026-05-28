@@ -1,0 +1,87 @@
+TOKENS RECONOCIDOS:
+-----------------------------------------------------------------
+TIPO                        LEXEMA                POSICIÓN
+-----------------------------------------------------------------
+PALABRA_RESERVADA           entero                línea 1, col 1
+IDENTIFICADOR               distancia             línea 1, col 8
+PUNTO_Y_COMA                ;                     línea 1, col 17
+PALABRA_RESERVADA           entero                línea 2, col 1
+IDENTIFICADOR               velocidad             línea 2, col 8
+PUNTO_Y_COMA                ;                     línea 2, col 17
+PALABRA_RESERVADA           entero                línea 3, col 1
+IDENTIFICADOR               limite                línea 3, col 8
+PUNTO_Y_COMA                ;                     línea 3, col 14
+PALABRA_RESERVADA           cadena                línea 4, col 1
+IDENTIFICADOR               objeto                línea 4, col 8
+PUNTO_Y_COMA                ;                     línea 4, col 14
+PALABRA_RESERVADA           booleano              línea 5, col 1
+IDENTIFICADOR               amenaza               línea 5, col 10
+PUNTO_Y_COMA                ;                     línea 5, col 17
+IDENTIFICADOR               distancia             línea 7, col 1
+ASIGNACION                  =                     línea 7, col 11
+ENTERO                      80                    línea 7, col 13
+PUNTO_Y_COMA                ;                     línea 7, col 15
+IDENTIFICADOR               velocidad             línea 8, col 1
+ASIGNACION                  =                     línea 8, col 11
+ENTERO                      120                   línea 8, col 13
+PUNTO_Y_COMA                ;                     línea 8, col 16
+IDENTIFICADOR               limite                línea 9, col 1
+ASIGNACION                  =                     línea 9, col 8
+ENTERO                      100                   línea 9, col 10
+PUNTO_Y_COMA                ;                     línea 9, col 13
+IDENTIFICADOR               objeto                línea 10, col 1
+ASIGNACION                  =                     línea 10, col 8
+CADENA                      "Avion detectado"     línea 10, col 10
+PUNTO_Y_COMA                ;                     línea 10, col 27
+IDENTIFICADOR               amenaza               línea 12, col 1
+ASIGNACION                  =                     línea 12, col 9
+IDENTIFICADOR               velocidad             línea 12, col 11
+OP_RELACIONAL               >                     línea 12, col 21
+IDENTIFICADOR               limite                línea 12, col 23
+PUNTO_Y_COMA                ;                     línea 12, col 29
+PALABRA_RESERVADA           reporte               línea 14, col 1
+PAREN_IZQUIERDO             (                     línea 14, col 8
+IDENTIFICADOR               objeto                línea 14, col 9
+PAREN_DERECHO               )                     línea 14, col 15
+PUNTO_Y_COMA                ;                     línea 14, col 16
+PALABRA_RESERVADA           reporte               línea 15, col 1
+PAREN_IZQUIERDO             (                     línea 15, col 8
+IDENTIFICADOR               distancia             línea 15, col 9
+PAREN_DERECHO               )                     línea 15, col 18
+PUNTO_Y_COMA                ;                     línea 15, col 19
+PALABRA_RESERVADA           reporte               línea 16, col 1
+PAREN_IZQUIERDO             (                     línea 16, col 8
+IDENTIFICADOR               velocidad             línea 16, col 9
+PAREN_DERECHO               )                     línea 16, col 18
+PUNTO_Y_COMA                ;                     línea 16, col 19
+PALABRA_RESERVADA           si                    línea 18, col 1
+IDENTIFICADOR               amenaza               línea 18, col 4
+PALABRA_RESERVADA           entonces              línea 18, col 12
+PALABRA_RESERVADA           alerta                línea 19, col 5
+PAREN_IZQUIERDO             (                     línea 19, col 11
+CADENA                      "Amenaza detectada por velocidad alta"línea 19, col 12
+PAREN_DERECHO               )                     línea 19, col 50
+PUNTO_Y_COMA                ;                     línea 19, col 51
+PALABRA_RESERVADA           fin                   línea 20, col 1
+PALABRA_RESERVADA           mientras              línea 22, col 1
+IDENTIFICADOR               distancia             línea 22, col 10
+OP_RELACIONAL               >                     línea 22, col 20
+ENTERO                      50                    línea 22, col 22
+PALABRA_RESERVADA           hacer                 línea 22, col 25
+IDENTIFICADOR               distancia             línea 23, col 5
+ASIGNACION                  =                     línea 23, col 15
+IDENTIFICADOR               distancia             línea 23, col 17
+OP_ARITMETICO               -                     línea 23, col 27
+ENTERO                      10                    línea 23, col 29
+PUNTO_Y_COMA                ;                     línea 23, col 31
+PALABRA_RESERVADA           reporte               línea 24, col 5
+PAREN_IZQUIERDO             (                     línea 24, col 12
+IDENTIFICADOR               distancia             línea 24, col 13
+PAREN_DERECHO               )                     línea 24, col 22
+PUNTO_Y_COMA                ;                     línea 24, col 23
+PALABRA_RESERVADA           fin                   línea 25, col 1
+PALABRA_RESERVADA           reporte               línea 27, col 1
+PAREN_IZQUIERDO             (                     línea 27, col 8
+CADENA                      "Escaneo finalizado"  línea 27, col 9
+PAREN_DERECHO               )                     línea 27, col 29
+PUNTO_Y_COMA                ;                     línea 27, col 30

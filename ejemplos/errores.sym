@@ -1,0 +1,10 @@
+⚠  ERRORES SINTÁCTICOS:
+ERROR SINTÁCTICO en línea 5: se esperaba 'PUNTO_Y_COMA' (en asignación a 'velocidad' — falta el ';' al final), pero se encontró '20'
+ERROR SINTÁCTICO en línea 5: instrucción desconocida o fuera de lugar: '20'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 5: instrucción desconocida o fuera de lugar: ';'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+
+TABLA DE SÍMBOLOS:
+----------------------------------------
+IDENTIFICADOR         TIPO
+----------------------------------------
+velocidad             entero

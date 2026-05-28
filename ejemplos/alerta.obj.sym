@@ -1,0 +1,152 @@
+⚠  ERRORES SINTÁCTICOS:
+ERROR SINTÁCTICO en línea 1: el archivo debe comenzar con la palabra 'programa', pero se encontró 'MOV'
+ERROR SINTÁCTICO en línea 1: se esperaba 'PUNTO_Y_COMA' (en cabecera del programa), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 1: se esperaba 'ASIGNACION' (en asignación a 'distancia' — falta el signo '='), pero se encontró ','
+ERROR SINTÁCTICO en línea 1: se esperaba un valor (variable, número, cadena o booleano) en la expresión, pero se encontró ','
+ERROR SINTÁCTICO en línea 1: se esperaba 'PUNTO_Y_COMA' (en asignación a 'distancia' — falta el ';' al final), pero se encontró '80'
+ERROR SINTÁCTICO en línea 1: instrucción desconocida o fuera de lugar: '80'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 2: se esperaba 'ASIGNACION' (en asignación a 'MOV' — falta el signo '='), pero se encontró 'velocidad'
+ERROR SINTÁCTICO en línea 2: se esperaba 'PUNTO_Y_COMA' (en asignación a 'MOV' — falta el ';' al final), pero se encontró ','
+ERROR SINTÁCTICO en línea 2: instrucción desconocida o fuera de lugar: ','. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 2: instrucción desconocida o fuera de lugar: '120'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 3: se esperaba 'ASIGNACION' (en asignación a 'MOV' — falta el signo '='), pero se encontró 'limite'
+ERROR SINTÁCTICO en línea 3: se esperaba 'PUNTO_Y_COMA' (en asignación a 'MOV' — falta el ';' al final), pero se encontró ','
+ERROR SINTÁCTICO en línea 3: instrucción desconocida o fuera de lugar: ','. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 3: instrucción desconocida o fuera de lugar: '100'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 4: se esperaba 'ASIGNACION' (en asignación a 'MOV' — falta el signo '='), pero se encontró 'objeto'
+ERROR SINTÁCTICO en línea 4: se esperaba 'PUNTO_Y_COMA' (en asignación a 'MOV' — falta el ';' al final), pero se encontró ','
+ERROR SINTÁCTICO en línea 4: instrucción desconocida o fuera de lugar: ','. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 4: instrucción desconocida o fuera de lugar: '"Avion detectado"'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 5: se esperaba 'ASIGNACION' (en asignación a 'LOAD' — falta el signo '='), pero se encontró 'velocidad'
+ERROR SINTÁCTICO en línea 6: se esperaba 'PUNTO_Y_COMA' (en asignación a 'LOAD' — falta el ';' al final), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 6: se esperaba 'ASIGNACION' (en asignación a 'LOAD' — falta el signo '='), pero se encontró 'limite'
+ERROR SINTÁCTICO en línea 7: se esperaba 'PUNTO_Y_COMA' (en asignación a 'LOAD' — falta el ';' al final), pero se encontró 'GT'
+ERROR SINTÁCTICO en línea 8: se esperaba 'ASIGNACION' (en asignación a 'GT' — falta el signo '='), pero se encontró 'STORE'
+ERROR SINTÁCTICO en línea 8: se esperaba 'PUNTO_Y_COMA' (en asignación a 'GT' — falta el ';' al final), pero se encontró 't1'
+ERROR SINTÁCTICO en línea 9: se esperaba 'ASIGNACION' (en asignación a 't1' — falta el signo '='), pero se encontró 'MOV'
+ERROR SINTÁCTICO en línea 9: se esperaba 'PUNTO_Y_COMA' (en asignación a 't1' — falta el ';' al final), pero se encontró 'amenaza'
+ERROR SINTÁCTICO en línea 9: se esperaba 'ASIGNACION' (en asignación a 'amenaza' — falta el signo '='), pero se encontró ','
+ERROR SINTÁCTICO en línea 9: se esperaba un valor (variable, número, cadena o booleano) en la expresión, pero se encontró ','
+ERROR SINTÁCTICO en línea 9: se esperaba 'PUNTO_Y_COMA' (en asignación a 'amenaza' — falta el ';' al final), pero se encontró 't1'
+ERROR SINTÁCTICO en línea 10: se esperaba 'ASIGNACION' (en asignación a 't1' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 10: se esperaba 'PUNTO_Y_COMA' (en asignación a 't1' — falta el ';' al final), pero se encontró 'objeto'
+ERROR SINTÁCTICO en línea 11: se esperaba 'ASIGNACION' (en asignación a 'objeto' — falta el signo '='), pero se encontró 'REPORTE'
+ERROR SINTÁCTICO en línea 12: se esperaba 'PUNTO_Y_COMA' (en asignación a 'objeto' — falta el ';' al final), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 12: se esperaba 'ASIGNACION' (en asignación a 'LOAD' — falta el signo '='), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 13: se esperaba 'PUNTO_Y_COMA' (en asignación a 'LOAD' — falta el ';' al final), pero se encontró 'REPORTE'
+ERROR SINTÁCTICO en línea 14: se esperaba 'ASIGNACION' (en asignación a 'REPORTE' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 14: se esperaba 'PUNTO_Y_COMA' (en asignación a 'REPORTE' — falta el ';' al final), pero se encontró 'velocidad'
+ERROR SINTÁCTICO en línea 15: se esperaba 'ASIGNACION' (en asignación a 'velocidad' — falta el signo '='), pero se encontró 'REPORTE'
+ERROR SINTÁCTICO en línea 16: se esperaba 'PUNTO_Y_COMA' (en asignación a 'velocidad' — falta el ';' al final), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 16: se esperaba 'ASIGNACION' (en asignación a 'LOAD' — falta el signo '='), pero se encontró 'amenaza'
+ERROR SINTÁCTICO en línea 17: se esperaba 'PUNTO_Y_COMA' (en asignación a 'LOAD' — falta el ';' al final), pero se encontró 'JMPF'
+ERROR SINTÁCTICO en línea 17: se esperaba 'ASIGNACION' (en asignación a 'JMPF' — falta el signo '='), pero se encontró 'L1'
+ERROR SINTÁCTICO en línea 18: se esperaba 'PUNTO_Y_COMA' (en asignación a 'JMPF' — falta el ';' al final), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 18: se esperaba 'ASIGNACION' (en asignación a 'LOAD' — falta el signo '='), pero se encontró '"Amenaza detectada por velocidad alta"'
+ERROR SINTÁCTICO en línea 19: se esperaba 'PUNTO_Y_COMA' (en asignación a 'LOAD' — falta el ';' al final), pero se encontró 'ALERTA'
+ERROR SINTÁCTICO en línea 20: se esperaba 'ASIGNACION' (en asignación a 'ALERTA' — falta el signo '='), pero se encontró 'L1'
+ERROR SINTÁCTICO en línea 21: se esperaba 'PUNTO_Y_COMA' (en asignación a 'ALERTA' — falta el ';' al final), pero se encontró 'L2'
+ERROR SINTÁCTICO en línea 22: se esperaba 'ASIGNACION' (en asignación a 'L2' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 22: se esperaba 'PUNTO_Y_COMA' (en asignación a 'L2' — falta el ';' al final), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 23: se esperaba 'ASIGNACION' (en asignación a 'distancia' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 23: se esperaba 'PUNTO_Y_COMA' (en asignación a 'distancia' — falta el ';' al final), pero se encontró '50'
+ERROR SINTÁCTICO en línea 23: instrucción desconocida o fuera de lugar: '50'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 25: se esperaba 'ASIGNACION' (en asignación a 'GT' — falta el signo '='), pero se encontró 'STORE'
+ERROR SINTÁCTICO en línea 25: se esperaba 'PUNTO_Y_COMA' (en asignación a 'GT' — falta el ';' al final), pero se encontró 't2'
+ERROR SINTÁCTICO en línea 26: se esperaba 'ASIGNACION' (en asignación a 't2' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 26: se esperaba 'PUNTO_Y_COMA' (en asignación a 't2' — falta el ';' al final), pero se encontró 't2'
+ERROR SINTÁCTICO en línea 27: se esperaba 'ASIGNACION' (en asignación a 't2' — falta el signo '='), pero se encontró 'JMPF'
+ERROR SINTÁCTICO en línea 27: se esperaba 'PUNTO_Y_COMA' (en asignación a 't2' — falta el ';' al final), pero se encontró 'L3'
+ERROR SINTÁCTICO en línea 28: se esperaba 'ASIGNACION' (en asignación a 'L3' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 28: se esperaba 'PUNTO_Y_COMA' (en asignación a 'L3' — falta el ';' al final), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 29: se esperaba 'ASIGNACION' (en asignación a 'distancia' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 29: se esperaba 'PUNTO_Y_COMA' (en asignación a 'distancia' — falta el ';' al final), pero se encontró '10'
+ERROR SINTÁCTICO en línea 29: instrucción desconocida o fuera de lugar: '10'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 31: se esperaba 'ASIGNACION' (en asignación a 'SUB' — falta el signo '='), pero se encontró 'STORE'
+ERROR SINTÁCTICO en línea 31: se esperaba 'PUNTO_Y_COMA' (en asignación a 'SUB' — falta el ';' al final), pero se encontró 't3'
+ERROR SINTÁCTICO en línea 32: se esperaba 'ASIGNACION' (en asignación a 't3' — falta el signo '='), pero se encontró 'MOV'
+ERROR SINTÁCTICO en línea 32: se esperaba 'PUNTO_Y_COMA' (en asignación a 't3' — falta el ';' al final), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 32: se esperaba 'ASIGNACION' (en asignación a 'distancia' — falta el signo '='), pero se encontró ','
+ERROR SINTÁCTICO en línea 32: se esperaba un valor (variable, número, cadena o booleano) en la expresión, pero se encontró ','
+ERROR SINTÁCTICO en línea 32: se esperaba 'PUNTO_Y_COMA' (en asignación a 'distancia' — falta el ';' al final), pero se encontró 't3'
+ERROR SINTÁCTICO en línea 33: se esperaba 'ASIGNACION' (en asignación a 't3' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 33: se esperaba 'PUNTO_Y_COMA' (en asignación a 't3' — falta el ';' al final), pero se encontró 'distancia'
+ERROR SINTÁCTICO en línea 34: se esperaba 'ASIGNACION' (en asignación a 'distancia' — falta el signo '='), pero se encontró 'REPORTE'
+ERROR SINTÁCTICO en línea 35: se esperaba 'PUNTO_Y_COMA' (en asignación a 'distancia' — falta el ';' al final), pero se encontró 'JMP'
+ERROR SINTÁCTICO en línea 35: se esperaba 'ASIGNACION' (en asignación a 'JMP' — falta el signo '='), pero se encontró 'L2'
+ERROR SINTÁCTICO en línea 36: se esperaba 'PUNTO_Y_COMA' (en asignación a 'JMP' — falta el ';' al final), pero se encontró 'L3'
+ERROR SINTÁCTICO en línea 37: se esperaba 'ASIGNACION' (en asignación a 'L3' — falta el signo '='), pero se encontró 'LOAD'
+ERROR SINTÁCTICO en línea 37: se esperaba 'PUNTO_Y_COMA' (en asignación a 'L3' — falta el ';' al final), pero se encontró '"Escaneo finalizado"'
+ERROR SINTÁCTICO en línea 37: instrucción desconocida o fuera de lugar: '"Escaneo finalizado"'. Se esperaba una declaración, asignación, si, mientras, alerta o reporte
+ERROR SINTÁCTICO en línea 39: se esperaba 'ASIGNACION' (en asignación a 'REPORTE' — falta el signo '='), pero se encontró 'HALT'
+ERROR SINTÁCTICO en línea ?: se esperaba 'PUNTO_Y_COMA' (en asignación a 'REPORTE' — falta el ';' al final), pero se encontró fin de archivo
+
+⚠  ERRORES SEMÁNTICOS:
+ERROR SEMÁNTICO en línea 1: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 1: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 2: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 2: la variable 'velocidad' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 3: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 3: la variable 'limite' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 4: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 4: la variable 'objeto' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 5: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 5: la variable 'velocidad' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 6: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 6: la variable 'limite' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 7: la variable 'GT' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 8: la variable 'STORE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 8: la variable 't1' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 9: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 9: la variable 'amenaza' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 9: la variable 't1' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 10: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 10: la variable 'objeto' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 11: la variable 'REPORTE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 12: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 12: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 13: la variable 'REPORTE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 14: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 14: la variable 'velocidad' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 15: la variable 'REPORTE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 16: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 16: la variable 'amenaza' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 17: la variable 'JMPF' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 17: la variable 'L1' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 18: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 19: la variable 'ALERTA' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 20: la variable 'L1' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 21: la variable 'L2' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 22: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 22: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 23: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 24: la variable 'GT' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 25: la variable 'STORE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 25: la variable 't2' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 26: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 26: la variable 't2' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 27: la variable 'JMPF' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 27: la variable 'L3' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 28: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 28: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 29: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 30: la variable 'SUB' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 31: la variable 'STORE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 31: la variable 't3' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 32: la variable 'MOV' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 32: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 32: la variable 't3' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 33: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 33: la variable 'distancia' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 34: la variable 'REPORTE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 35: la variable 'JMP' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 35: la variable 'L2' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 36: la variable 'L3' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 37: la variable 'LOAD' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 38: la variable 'REPORTE' se usa sin haber sido declarada
+ERROR SEMÁNTICO en línea 39: la variable 'HALT' se usa sin haber sido declarada
+
+TABLA DE SÍMBOLOS:
+----------------------------------------
+IDENTIFICADOR         TIPO
+----------------------------------------

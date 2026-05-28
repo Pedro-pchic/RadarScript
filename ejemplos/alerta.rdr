@@ -1,0 +1,27 @@
+entero distancia;
+entero velocidad;
+entero limite;
+cadena objeto;
+booleano amenaza;
+
+distancia = 80;
+velocidad = 120;
+limite = 100;
+objeto = "Avion detectado";
+
+amenaza = velocidad > limite;
+
+reporte(objeto);
+reporte(distancia);
+reporte(velocidad);
+
+si amenaza entonces
+    alerta("Amenaza detectada por velocidad alta");
+fin
+
+mientras distancia > 50 hacer
+    distancia = distancia - 10;
+    reporte(distancia);
+fin
+
+reporte("Escaneo finalizado");

@@ -1,0 +1,40 @@
+programa radar_completa;
+
+entero distancia;
+entero velocidad;
+entero limite_velocidad;
+entero zona_segura;
+cadena objeto;
+cadena sector;
+booleano amenaza;
+booleano zona_critica;
+
+distancia = 90;
+velocidad = 140;
+limite_velocidad = 100;
+zona_segura = 50;
+objeto = "Dron no identificado";
+sector = "Sector Oeste";
+
+amenaza = velocidad > limite_velocidad;
+zona_critica = distancia < zona_segura;
+
+reporte(objeto);
+reporte(sector);
+reporte(distancia);
+reporte(velocidad);
+
+si amenaza entonces
+    alerta("Amenaza por velocidad superior al limite");
+fin
+
+mientras distancia > zona_segura hacer
+    distancia = distancia - 10;
+    reporte(distancia);
+fin
+
+si distancia == zona_segura entonces
+    alerta("Objeto alcanzo el limite de zona segura");
+fin
+
+reporte("Analisis radar finalizado");

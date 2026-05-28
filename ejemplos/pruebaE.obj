@@ -1,0 +1,24 @@
+MOV distancia_objetivo, 75
+MOV velocidad_objetivo, 320
+MOV altitud_objetivo, 1500.50
+MOV identificador, "DRON-X14"
+MOV amenaza_detectada, verdadero
+LOAD "=== SISTEMA RADAR ACTIVADO ==="
+REPORTE
+LOAD identificador
+REPORTE
+LOAD distancia_objetivo
+REPORTE
+LOAD velocidad_objetivo
+REPORTE
+LOAD altitud_objetivo
+REPORTE
+LOAD amenaza_detectada
+JMPF L1
+LOAD "OBJETO HOSTIL DETECTADO"
+ALERTA
+L1:
+MOV velocidad_objetivo, velocidad_objetivo
+LOAD "Analisis finalizado"
+REPORTE
+HALT

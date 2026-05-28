@@ -1,0 +1,11 @@
+⚠  ERRORES SEMÁNTICOS:
+ERROR SEMÁNTICO en línea 7: tipo incompatible — la variable 'numero' es 'entero' pero se intenta asignar un valor de tipo 'cadena'
+ERROR SEMÁNTICO en línea 8: tipo incompatible — la variable 'mensaje' es 'cadena' pero se intenta asignar un valor de tipo 'entero'
+ERROR SEMÁNTICO en línea 9: la variable 'variable_no_declarada' se usa sin haber sido declarada
+
+TABLA DE SÍMBOLOS:
+----------------------------------------
+IDENTIFICADOR         TIPO
+----------------------------------------
+numero                entero
+mensaje               cadena

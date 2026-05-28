@@ -1,0 +1,11 @@
+MOV numero, 100
+MOV numero, "esto es un error de tipo"
+LOAD numero
+LOAD 50
+ADD_OR_CONCAT
+STORE t1
+MOV mensaje, t1
+MOV variable_no_declarada, 99
+LOAD "Fin"
+REPORTE
+HALT

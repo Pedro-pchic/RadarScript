@@ -1,0 +1,6 @@
+(=, 100, -, numero)
+(=, "esto es un error de tipo", -, numero)
+(CONCAT_O_SUMA, numero, 50, t1)
+(=, t1, -, mensaje)
+(=, 99, -, variable_no_declarada)
+(REPORTE, "Fin", -, -)
